@@ -44,6 +44,7 @@ sales-etl-pipeline/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+```
 
 ## ETL Workflow
 
@@ -160,3 +161,4 @@ SELECT * FROM sales;
 Final Year Computer Engineering Student
 
 Aspiring Data Engineer
+
